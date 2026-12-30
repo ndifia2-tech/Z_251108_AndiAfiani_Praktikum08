@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Praktikum8</string>
+    <string name="member_session">Member: %1$s</string>
+    <string name="member_unknown">Tidak diketahui</string>
+    <string name="loading_films">Memuat data film...</string>
+    <string name="films_empty">Belum ada film</string>
+    <string name="no_more_films">Tidak ada data lagi</string>
+    <string name="connection_failed">Tidak dapat terhubung ke server</string>
+    <string name="film_load_failed">Gagal memuat daftar (kode %1$d)</string>
+    <string name="film_page_status">Halaman %1$d dari %2$d | Menampilkan %3$d dari %4$d film</string>
+</resources>

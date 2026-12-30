@@ -1,0 +1,5 @@
+jawaban chekpoint 6, pertanyaan 1,2 dan 3
+
+1. Karena ViewModel menyimpan data saat perubahan konfigurasi, sedangkan Activity dibuat ulang ketika layar diputar.
+2. lifecycleScope mengikuti siklus hidup Activity, sedangkan viewModelScope mengikuti siklus hidup ViewModel dan tetap bertahan saat Activity dibuat ulang karena rotasi.
+3. Karena Repository bertugas mengolah data API, sedangkan Activity bertugas menampilkan data. Hal ini membuat kode lebih rapi dan mudah dikelola.
